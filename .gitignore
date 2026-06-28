@@ -1,0 +1,6 @@
+﻿# Ignore local secrets and build artifacts
+.env
+.env.*
+__pycache__/
+*.pyc
+
